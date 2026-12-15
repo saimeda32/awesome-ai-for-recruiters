@@ -14,7 +14,7 @@ A useful entry answers one question. What can recruiting teams accomplish with i
 
 | Starting point | What to look for |
 | --- | --- |
-| [Greenhouse integrations](https://www.greenhouse.com/integrations) | Check which hiring task the integration supports and what data it uses. |
+| [Recruiting projects](https://github.com/topics/recruiting) | Check which hiring task the integration supports and what data it uses. |
 | Official documentation and release notes | Confirm the specific feature and check for renames, access restrictions or retirement notices. |
 
 Use these sources for discovery. Verify the specific feature against the publisher’s own material before listing it. A successful link check only establishes that a URL responded.
